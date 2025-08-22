@@ -1,0 +1,1 @@
+python -u "c:\Users\FumiyaTomozaki\Desktop\DEV\Assistente mental\tocador de fim de semana\src\main.py"
